@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Snazzy Paws Grooming for inquiries or feedback">
+    <title>Snazzy Paws Grooming | Contact Us</title>
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="Snazzy Paws Grooming Logo" class="logo">
+                <h1>Snazzy Paws Grooming</h1>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="booking.html" class="nav-link">Booking</a></li>
+                <li><a href="contact.html" class="nav-link active" aria-current="page">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content" class="main-content">
+        <section class="contact-section">
+            <div class="container">
+                <h2>Contact Us</h2>
+                <p class="section-intro">Get in touch with our friendly team. We're here to help with all your dog grooming needs!</p>
+                
+                <div class="contact-container">
+                    <div class="contact-info">
+                        <div class="map-container">
+                            <h3>Find Us</h3>
+                            <div class="map-placeholder" role="img" aria-label="Map showing Snazzy Paws Grooming location at 123 Pet Street, Animal City">
+                                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3857.0289527167497!2d174.71993207844525!3d-36.86584529084234!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x6d0d471233b27243%3A0x56925ebc833ee8ee!2sAuckland%20Zoo!5e1!3m2!1sen!2snz!4v1765438853304!5m2!1sen!2snz" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                                <div class="map-fallback">
+                                    <p>Map: Snazzy Paws Grooming</p>
+                                    <p>123 Pet Street, Animal City</p>
+                                    <p>Click to open in Google Maps</p>
+                                </div>
+                            </div>
+                            <a href="https://maps.google.co.nz/?q=123+Pet+Street+Animal+City" class="map-link" target="_blank">
+                                Open in Google Maps
+                            </a>
+                        </div>
+                        
+                        <div class="contact-details">
+                            <h3>Contact Details</h3>
+                            <ul class="contact-list">
+                                <li class="contact-item">
+                                    <strong>Address:</strong> 123 Pet Street, Animal City, AC 10101
+                                </li>
+                                <li class="contact-item">
+                                    <strong>Phone:</strong> (09) 123-4567
+                                </li>
+                                <li class="contact-item">
+                                    <strong>Email:</strong> info@snazzypaws.co.nz
+                                </li>
+                                <li class="contact-item">
+                                    <strong>Emergency:</strong> (09) 987-6543
+                                </li>
+                            </ul>
+                            
+                            <div class="social-links">
+                                <h4>Follow Us</h4>
+                                <div class="social-icons">
+                                    <a href="#" class="social-link" aria-label="Facebook">FB</a>
+                                    <a href="#" class="social-link" aria-label="Instagram">IG</a>
+                                    <a href="#" class="social-link" aria-label="Twitter">TW</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <form class="contact-form" aria-label="Contact Form">
+                        <h3>Send us a Message</h3>
+                        
+                        <div class="form-group">
+                            <label for="contact-name" class="required">Full Name</label>
+                            <input type="text" id="contact-name" name="contact-name" required 
+                                   placeholder="Your full name"
+                                   aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-email" class="required">Email Address</label>
+                            <input type="email" id="contact-email" name="contact-email" required 
+                                   placeholder="your.email@example.co.nz"
+                                   aria-required="true">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="contact-phone">Phone Number</label>
+                            <input type="tel" id="contact-phone" name="contact-phone" 
+                                   placeholder="(09) 123-4567"
+                                   pattern="[0-9\-\(\)\s]+">
+                            <small>Optional, but helpful for urgent matters</small>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Subject</label>
+                            <select id="subject" name="subject">
+                                <option value="">Select a topic</option>
+                                <option value="general">General Inquiry</option>
+                                <option value="booking">Booking Question</option>
+                                <option value="feedback">Feedback</option>
+                                <option value="emergency">Emergency</option>
+                                <option value="other">Other</option>
+                            </select>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message" class="required">Message</label>
+                            <textarea id="message" name="message" required 
+                                      placeholder="How can we help you today?"
+                                      rows="6"
+                                      aria-required="true"></textarea>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label class="checkbox-label">
+                                <input type="checkbox" name="newsletter" checked>
+                                <span>Subscribe to our newsletter for grooming tips and promotions</span>
+                            </label>
+                        </div>
+                        
+                        <div class="form-submit">
+                            <button type="submit" class="submit-btn">Send Message</button>
+                            <p class="form-note">We typically respond within 1 business day.</p>
+                        </div>
+                    </form>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Snazzy Paws Grooming</h3>
+                    <p>123 Pet Street, Animal City</p>
+                    <p>Phone: (09) 123-4567</p>
+                    <p>Email: info@snazzypaws.co.nz</p>
+                </div>
+                <div class="opening-hours">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours-list">
+                        <li>Monday - Saturday: 9:00 AM - 5:00 PM</li>
+						<li>Sunday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 Snazzy Paws Grooming. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

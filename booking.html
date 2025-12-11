@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Book your dog's grooming appointment at Snazzy Paws">
+    <title>Snazzy Paws Grooming | Book Appointment</title>
+    <link rel="stylesheet" href="css/style.min.css">
+</head>
+<body>
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+    
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="Snazzy Paws Grooming Logo" class="logo">
+                <h1>Snazzy Paws Grooming</h1>
+            </div>
+        </div>
+    </header>
+
+    <nav class="navbar" aria-label="Main Navigation">
+        <div class="container">
+            <ul class="nav-list">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="services.html" class="nav-link">Services</a></li>
+                <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                <li><a href="booking.html" class="nav-link active" aria-current="page">Booking</a></li>
+                <li><a href="contact.html" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="main-content" class="main-content">
+        <section class="booking-section">
+            <div class="container">
+                <h2>Book Your Appointment</h2>
+                <p class="section-intro">Fill out the form below to schedule your dog's grooming session. We'll confirm your appointment within 24 hours.</p>
+                
+                <div class="booking-container">
+                    <form class="booking-form" aria-label="Grooming Appointment Booking Form">
+                        <fieldset class="form-fieldset">
+                            <legend>Owner Information</legend>
+                            
+                            <div class="form-group">
+                                <label for="owner-name" class="required">Full Name</label>
+                                <input type="text" id="owner-name" name="owner-name" required 
+                                       placeholder="Enter your full name"
+                                       aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="email" class="required">Email Address</label>
+                                <input type="email" id="email" name="email" required 
+                                       placeholder="your.email@example.co.nz"
+                                       aria-required="true">
+                                <small>We'll send confirmation to this email</small>
+                            </div>
+                        </fieldset>
+
+                        <fieldset class="form-fieldset">
+                            <legend>Dog Information</legend>
+                            
+                            <div class="form-group">
+                                <label for="dog-name" class="required">Dog's Name</label>
+                                <input type="text" id="dog-name" name="dog-name" required 
+                                       placeholder="Enter your dog's name"
+                                       aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="breed" class="required">Breed</label>
+                                <input type="text" id="breed" name="breed" required 
+                                       placeholder="e.g., Golden Retriever"
+                                       aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="age" class="required">Age (years)</label>
+                                <input type="number" id="age" name="age" min="0" max="30" required 
+                                       placeholder="e.g., 3"
+                                       aria-required="true">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="weight">Weight (lbs)</label>
+                                <input type="number" id="weight" name="weight" min="1" max="200" 
+                                       placeholder="Approximate weight">
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="notes">Additional Notes</label>
+                                <textarea id="notes" name="notes" 
+                                          placeholder="Any special instructions or concerns about your dog's grooming..."
+                                          rows="4"></textarea>
+                            </div>
+                        </fieldset>
+
+                        <div class="form-submit">
+                            <button type="submit" class="submit-btn">Book Appointment</button>
+                            <p class="form-note">By submitting, you agree to our <a href="#"> policies</a>. We require 24-hour notice for cancellations.</p>
+                        </div>
+                    </form>
+                    
+                    <div class="booking-info">
+                        <h3>What to Expect</h3>
+                        <ul class="info-list">
+                            <li>Appointments typically last 2-3 hours</li>
+                            <li>Please arrive 5 minutes early</li>
+                            <li>Bring vaccination records (first visit)</li>
+                            <li>Dogs must be on leash</li>
+                            <li>We'll call you 30 minutes before completion</li>
+                        </ul>
+                        
+                        <div class="emergency-note">
+                            <h4>Emergency Contact</h4>
+                            <p>If you need to cancel urgently, call us at <strong>(09) 123-4567</strong></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-info">
+                    <h3>Snazzy Paws Grooming</h3>
+                    <p>123 Pet Street, Animal City</p>
+                    <p>Phone: (09) 123-4567</p>
+                    <p>Email: info@snazzypaws.co.nz</p>
+                </div>
+                <div class="opening-hours">
+                    <h4>Opening Hours</h4>
+                    <ul class="hours-list">
+                        <li>Monday - Saturday: 9:00 AM - 5:00 PM</li>
+						<li>Sunday: Closed</li>
+                    </ul>
+                </div>
+            </div>
+            <p class="copyright">&copy; 2025 Snazzy Paws Grooming. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>
